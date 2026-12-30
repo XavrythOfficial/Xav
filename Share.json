@@ -45,11 +45,11 @@
       "share": {
         "2026-12-30": 1
       },
-      "utang": 0,
-      "idHilang": [],
-      "ids": [
+      "utang": 2,
+      "idHilang": [
         "120363430786033390@newsletter"
-      ]
+      ],
+      "ids": []
     },
     "6285187974772": {
       "share": {
@@ -93,27 +93,27 @@
     },
     "6287869039339": {
       "share": {},
-      "utang": 0,
-      "idHilang": [],
-      "ids": [
+      "utang": 2,
+      "idHilang": [
         "120363431560635780@newsletter",
         "120363413368880544@newsletter",
         "120363430747044665@newsletter",
         "120363432240796531@newsletter",
         "120363431208733731@newsletter"
-      ]
+      ],
+      "ids": []
     },
     "6288242059114": {
       "share": {},
-      "utang": 0,
-      "idHilang": [],
-      "ids": [
+      "utang": 2,
+      "idHilang": [
         "120363433611213092@newsletter",
         "120363434031403058@newsletter",
         "120363417510952095@newsletter",
         "120363435556759335@newsletter",
         "120363433868533300@newsletter"
-      ]
+      ],
+      "ids": []
     }
   },
   "grupTag": "120363433269944522@g.us",
